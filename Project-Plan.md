@@ -6,7 +6,7 @@ The aim of this project is to obtain a complete genome of L. ferriphilum in orde
 
 ## Analyses 
 ### 1 Reads preprocessing: trimming + quality check (before and after) 
-Software: Trimmomatic (+ Inside Canu) 
+Software: Trimmomatic + FastQC
 
 Estimated running time: 15 min per file (2 cores)
 
