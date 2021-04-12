@@ -37,14 +37,35 @@ Estimated running time: 5 + 8 h (1 core)
 ### Checkpoints for finished analyses: 
 15/4: Genome assembly & genome annotation 
 
+28/4: Synteny comparison 
+
 4/5: RNA mapping 
+
+11/5: Analysis of differential expression 
 
 ## Data & Organization 
 ### Data to be used: 
 PacBio long reads and RNA-seq data. 
+
+Overview of the data: 
+
+![files_table](https://user-images.githubusercontent.com/78213575/114411776-c82cee00-9bac-11eb-9a4e-28eab58ba8bb.PNG)
 
 ### Organization: 
 * Store the metadata in an excel sheet and keep the data structured: one sample per row and one variable per column. Avoid spaces and use consistent, informative names. Save in .csv files. 
 * Keep the code in the GitHub repository, but not big data files. 
 * Use informative file names to find things easily, and enumerate folders for the different steps of the analysis. 
 * Compress big data files such as files in FASTQ and SAM format. 
+
+File structure: 
+
+* GenomeAnalysis
+  * analyses
+    * 01_genome_assembly
+    * 02_quality_assessment
+    * 03_annotation
+    * 04_synteny_comparison
+    * 05_reads_preprocessing
+    * 06_mapping_diffexp
+  * code 
+  * raw_data 
