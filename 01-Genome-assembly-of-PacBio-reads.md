@@ -1,0 +1,13 @@
+9/4 - 21 
+
+## Method 
+
+Canu was used for the assembly since it is specifically made for assembling PacBio sequences. Canu was run specifying the genome size as 3 MB and that the reads are from PacBio. 
+
+## Results 
+
+An output file with the contigs in fasta format was retrieved, and the report file specified results such as the number of contigs, N50 and amount of overlaps. The number of contigs found was 5. 
+
+## Discussion 
+
+In the article, they had 2 contigs while I have 5. 
