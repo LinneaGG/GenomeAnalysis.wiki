@@ -1,0 +1,21 @@
+14/4 - 21
+
+## Method 
+
+For the quality assessment I used both MUMmerplot and QUAST in order to compare the results. 
+
+In order to run MUMmerplot you first have to run MUMmer with your assembled contigs and your reference genome. Here I used the parameters -mum, -b, and -c. There parameters will find all maximal unique matches (-mum) between the reference and query on both the forward and reverse strands (-b) and report all the match positions relative to the forward strand (-c). 
+
+Next, MUMmerplot was run using the parameter -R with the reference genome and -Q with the contig assembly, as well as --png in order to make the output graph a .png file. 
+
+QUAST was also run with the assembled contigs and the reference genome. 
+
+## Results 
+
+MUMmerplot generated a plot of the reference genome against the assembled contigs: 
+
+![](https://raw.githubusercontent.com/LinneaGG/GenomeAnalysis/main/analyses/02_quality_assessment/mummer.png)
+
+QUAST 
+
+## Discussion 
