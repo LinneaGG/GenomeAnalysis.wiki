@@ -16,6 +16,6 @@ MUMmerplot generated a plot of the reference genome against the assembled contig
 
 ![](https://raw.githubusercontent.com/LinneaGG/GenomeAnalysis/main/analyses/02_quality_assessment/mummer.png)
 
-QUAST 
+QUAST generated a report with information such as contig lengths and GC content. 
 
 ## Discussion 
