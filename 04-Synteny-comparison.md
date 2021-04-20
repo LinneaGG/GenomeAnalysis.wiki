@@ -17,3 +17,5 @@ The sequences are 93.03% identical.
 In the article, they mention some features where the ML-04 strain differs from the L.ferriphilum^T strain that is the subject of the article. ML-04 has no kch gene, has one less amino acid decarboxylase, and don't have all of the proteins against acid stress that L.ferriphilum^T have. 
 
 However, compared to the other strains that are discussed in the article, the ML-04 strain seem to share a lot of features with L.ferriphilum^T. 
+
+We can see in the dot plot that the assembled genome has a big part of its genome that doesn't overlap with the ML-04 genome. There is also a small piece that is inverted. 
