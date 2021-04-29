@@ -31,7 +31,7 @@ Estimated running time: 15 min per file (2 cores)
 ### 6 Mapping and counting RNA-seq reads, and analysing differential expression 
 Software: BWA & Htseq & DESeq2 
 
-Estimated running time: 5 + 8 h (1 core) 
+Estimated running time: 5 + 8 h (2 cores) 
 
 ## Timeframe 
 ### Checkpoints for finished analyses: 
