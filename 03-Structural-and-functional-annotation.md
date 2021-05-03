@@ -2,7 +2,7 @@
 
 ## Method 
 
-Prokka was used for the annotation, only specifying the prefix and the fasta file to be used. 
+Prokka was used for the annotation, only specifying the prefix and the fasta file to be used (see /code/02_prokka). 
 
 ## Results 
 
