@@ -2,7 +2,7 @@
 
 ## Method 
 
-Canu was used for the assembly since it is specifically made for assembling PacBio sequences. Canu was run specifying the genome size as 3 MB and that the reads are from PacBio. 
+Canu was used for the assembly since it is specifically made for assembling PacBio sequences. Canu was run specifying the genome size as 3 MB and that the reads are from PacBio (see /code/01_canu). 
 
 ## Results 
 
