@@ -5,7 +5,7 @@
 In the raw data, we already have both untrimmed RNA data as well as trimmed reads. In this step, I trimmed and checked the quality of one of the RNA raw data files, but going forward in the project I will be using the already trimmed reads. This step is simply to visualise the differences in quality between trimmed and untrimmed reads. 
 
 First, the quality of the untrimmed reads were checked using FastQC, specifying the input file and the output path. 
-Next, Trimmomatic was used on the same input file with the parameters LEADING:20 TRAILING:20 MINLEN:50 to trim it which gave 4 output files. FastQC was then used on these reads to check the quality again. 
+Next, Trimmomatic was used on the same input file with the parameters LEADING:20 TRAILING:20 MINLEN:50  to trim it which gave 4 output files (see /code/05_fastqc_trimmomatic). FastQC was then used on these reads to check the quality again. 
 
 ## Results 
 
