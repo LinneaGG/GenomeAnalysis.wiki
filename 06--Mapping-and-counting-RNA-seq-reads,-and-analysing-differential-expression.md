@@ -4,7 +4,11 @@
 
 Mapping the RNA reads was done using BWA. `bwa index` was first used to index the sequences, and then `bwa mem` was used on the trimmed RNA paired reads, which was piped into `samtools sort` to sort them. To run the command on all of the reads in the same script, a for-loop was used (see /code/06_bwa.sh). 
 
+Htseq was used to count the features, but before running there were some things that needed to be done: 
+* Any nucleotide sequences in the annotation.gff file from step 03 had to be removed. 
+* In the metadata, the RNA reads that were from the continuous culture or batch culture had to be indentified. 
 
+Htseq was then run for each of the output files from the bwa run. This was done by using `samtools index` and then `htseq-count` (see /code/06_htseq). 
 
 ## Results 
 
