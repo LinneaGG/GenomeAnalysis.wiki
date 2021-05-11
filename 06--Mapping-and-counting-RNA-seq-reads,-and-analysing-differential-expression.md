@@ -10,8 +10,15 @@ Htseq was used to count the features, but before running there were some things 
 
 Htseq was then run for each of the output files from the bwa run. This was done by using `samtools index` and then `htseq-count` (see /code/06_htseq). 
 
+DESeq2 was used to analyse the differential expression. DESeq2 is an R package that does a differential gene expression analysis based on the negative binomial distribution. 
+
+DESeq2 was run in R by using the output files from running htseq, and labeling which were from the continuous culture and which were from the batch culture (see /code/06_deseq2). A plot was then made to visualise the reults. 
+
 ## Results 
 
 
+The plot generated from DESeq2: 
+
+![](https://raw.githubusercontent.com/LinneaGG/GenomeAnalysis/main/analyses/06_mapping_diffexp/deseq_plot.png)
 
 ## Discussion 
