@@ -19,3 +19,5 @@ MUMmerplot generated a plot of the reference genome against the assembled contig
 QUAST generated a report with information such as contig lengths and GC content. 
 
 ## Discussion 
+
+You can see in the MUMmerplot that the assembled contigs align well against the reference genome. At the right-most side of the graph one of the small contigs align inversely, but none of the three other contigs align with anything in the reference. 
