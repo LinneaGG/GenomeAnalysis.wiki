@@ -10,4 +10,4 @@ An output file with the contigs in fasta format was retrieved, and the report fi
 
 ## Discussion 
 
-In the article, they had 2 contigs while I have 5. The extra contigs I got are all very small and don't seem to be anything of value to the project, and likely only appeared randomly due to the stochasticity of the assembly. 
+In the article, they had 2 contigs while I have 5. The extra contigs I are all very small and don't seem to be anything of value to the project, and likely only appeared randomly due to the stochasticity of the assembly. 
