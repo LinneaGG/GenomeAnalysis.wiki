@@ -31,12 +31,12 @@ By filtering the genes in the report by all genes with a log fold change over 4 
 
 7 genes were found to have a log fold change over 4, and 9 with a log fold change below -4. Several of the genes were annotated as "hypothethical protein", so additional investigation would have to be done to learn more about those genes. The rest of the genes were annotated as follows: 
 
+Continuous culture: 
 * Adenylylsulfate reductase subunit alpha
 * Adenylylsulfate reductase subunit beta 
 * Sulfite reductase [ferredoxin]
 
- 
-
+Batch culture: 
 * Flagellar FliL protein
 * Flagellar biosynthetic protein FlhB
 * Cytochrome c4
@@ -52,3 +52,5 @@ They also found that the batch culture had decreased transcript counts of some c
 the production of reducing power in the form of NAD(P)H. 
 
 The cation efflux system proteins that were found have to do with metal resitance, which was also found in the article to be more highly expressed in the batch culture. This is because in the continuous culture, the bacteria was grown with only trace concentrations of metals required for cellular metabolism, which is why they didn't have as highly expressed metal resistance systems. 
+
+Adenylylsulfate reductase and sulfite reductase were also found to be more highly expressed in the continuous culture. 
