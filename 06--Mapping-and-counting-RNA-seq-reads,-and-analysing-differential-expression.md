@@ -12,7 +12,7 @@ Htseq was then run for each of the output files from the bwa run. This was done 
 
 DESeq2 was used to analyse the differential expression. DESeq2 is an R package that does a differential gene expression analysis based on the negative binomial distribution. 
 
-DESeq2 was run in R by using the output files from running htseq, and labeling which were from the continuous culture and which were from the batch culture (see /code/06_deseq2). A plot was then made to visualise the reults. 
+DESeq2 was run in R by using the output files from running htseq, and labeling which were from the continuous culture and which were from the batch culture (see /code/06_deseq2). A plot was then made to visualise the reults, and a report was generated to show more details of the genes that differ. 
 
 ## Results 
 
@@ -27,6 +27,20 @@ A report was also generated from DESeq2, showing the the gene IDs along with the
 
 In the DESeq2 plot, each point represents a gene and how much expression differs between the continuous and the batch culture. The points higher or lower on the y-axis are the genes that are more expressed in either the continuous or batch culture, i.e. these genes are where the cultures differ the most. The more statistically significant points are coloured blue. 
 
-By filtering the genes in the report by (values), I can see the genes that differ the most in expression between the cultures. The genes have an ID that can be looked up (using `grep`) in the annotation.gff file from the annotation step. 
+By filtering the genes in the report by all genes with a log fold change over 4 or below -4, I can see the genes that differ the most in expression between the cultures. The genes have an ID that can be looked up (using `grep`) in the annotation.gff file from the annotation step. 
 
-(list of genes) 
+7 genes were found to have a log fold change over 4, and 9 with a log fold change below -4. Several of the genes were annotated as "hypothethical protein", so additional investigation would have to be done to learn more about those genes. The rest of the genes were annotated as follows: 
+
+* Adenylylsulfate reductase subunit alpha
+* Adenylylsulfate reductase subunit beta 
+* Sulfite reductase [ferredoxin]
+
+* Flagellar FliL protein
+* Flagellar biosynthetic protein FlhB
+* Cytochrome c4
+* Cation efflux system protein CusA
+* Cation efflux system protein CusB
+* Cbb3-type cytochrome c oxidase subunit CcoN1
+
+(For full outputs from annotation.gff, see analyses/06_mapping_diffexp/diffexp_genes.txt)
+
