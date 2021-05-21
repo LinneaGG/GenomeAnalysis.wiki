@@ -21,6 +21,12 @@ The plot generated from DESeq2:
 
 ![Rplot_deseq2](https://user-images.githubusercontent.com/78213575/118504573-ecd83080-b72b-11eb-9237-f78dee2d20a8.png)
 
+A report was also generated from DESeq2, showing the the gene IDs along with their log fold change value. 
+
 ## Discussion 
 
 In the DESeq2 plot, each point represents a gene and how much expression differs between the continuous and the batch culture. The points higher or lower on the y-axis are the genes that are more expressed in either the continuous or batch culture, i.e. these genes are where the cultures differ the most. The more statistically significant points are coloured blue. 
+
+By filtering the genes in the report by (values), I can see the genes that differ the most in expression between the cultures. The genes have an ID that can be looked up (using `grep`) in the annotation.gff file from the annotation step. 
+
+(list of genes) 
