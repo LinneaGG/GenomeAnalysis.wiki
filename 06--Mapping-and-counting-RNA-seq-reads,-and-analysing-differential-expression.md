@@ -35,6 +35,7 @@ By filtering the genes in the report by all genes with a log fold change over 4 
 * Adenylylsulfate reductase subunit beta 
 * Sulfite reductase [ferredoxin]
 
+
 * Flagellar FliL protein
 * Flagellar biosynthetic protein FlhB
 * Cytochrome c4
