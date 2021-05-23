@@ -8,7 +8,7 @@ Htseq was used to count the features, but before running there were some things 
 * Any nucleotide sequences in the annotation.gff file from step 03 had to be removed. 
 * In the metadata, the RNA reads that were from the continuous culture or batch culture had to be indentified. 
 
-Htseq was then run for each of the output files from the bwa run. This was done by using `samtools index` and then `htseq-count` (see /code/06_htseq). 
+Htseq was then run for each of the output files from the bwa run as well as the annotation.gff file from the annotation step. This was done by using `samtools index` and then `htseq-count` (see /code/06_htseq). 
 
 DESeq2 was used to analyse the differential expression. DESeq2 is an R package that does a differential gene expression analysis based on the negative binomial distribution. 
 
