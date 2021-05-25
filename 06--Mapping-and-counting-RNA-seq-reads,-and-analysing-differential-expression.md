@@ -48,8 +48,7 @@ Batch culture:
 
 In the paper, they found that the batch culture that grew on chalcopyrite had enhanced motility, which could be explained by the two flagellar proteins that were found here. 
 
-They also found that the batch culture had decreased transcript counts of some cytochromes, which we can also see here. They theorise this could indicate a shift in electron transport away from proton motive force and ATP generation toward
-the production of reducing power in the form of NAD(P)H. 
+They also found that the batch culture had increased transcript counts of cytochrome c, which we can also see here. 
 
 The cation efflux system proteins that were found have to do with metal resitance, which was also found in the article to be more highly expressed in the batch culture. This is because in the continuous culture, the bacteria was grown with only trace concentrations of metals required for cellular metabolism, which is why they didn't have as highly expressed metal resistance systems. 
 
